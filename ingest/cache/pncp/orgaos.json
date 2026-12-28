@@ -1,0 +1,21 @@
+{
+ "ibge": "4209458",
+ "baixadoEm": "2026-12-28",
+ "orgaos": [
+  {
+   "cnpj": "95993077000116",
+   "nome": "MUNICIPIO DE LAJEADO GRANDE",
+   "compras": 109
+  },
+  {
+   "cnpj": "10460008000194",
+   "nome": "FUNDO MUNICIPAL DE SAUDE DE LAJEADO GRANDE",
+   "compras": 26
+  },
+  {
+   "cnpj": "01164577000100",
+   "nome": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DO MUNICIPIO DE LAJEADO GRANDE",
+   "compras": 6
+  }
+ ]
+}
