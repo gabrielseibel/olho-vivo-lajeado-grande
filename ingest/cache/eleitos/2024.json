@@ -1,0 +1,157 @@
+{
+ "ano": 2024,
+ "municipio": "Lajeado Grande",
+ "uf": "SC",
+ "codigoTse": "80586",
+ "fonte": "Tribunal Superior Eleitoral (TSE), Repositório de Dados Eleitorais: candidaturas, votação por município e bens declarados de 2024",
+ "baixadoEm": "2026-12-27",
+ "prefeitos": [
+  {
+   "nome": "Anderson Elias Bianchi",
+   "nomeUrna": "Anderson Bianchi",
+   "partido": "REPUBLICANOS",
+   "numero": "10",
+   "votos": 951,
+   "eleito": true,
+   "situacao": "Eleito",
+   "bens": 886797.02,
+   "pct": 64.26,
+   "vice": {
+    "nome": "Ivan José Baggio",
+    "nomeUrna": "Ivan Baggio",
+    "partido": "MDB",
+    "bens": 2157119.72
+   },
+   "coligacao": "TRABALHANDO PARA UM MUNICÍPIO DE TODOS"
+  },
+  {
+   "nome": "Ronei Antonio Dal Magro",
+   "nomeUrna": "Ronei",
+   "partido": "PL",
+   "numero": "22",
+   "votos": 529,
+   "eleito": false,
+   "situacao": "Não eleito",
+   "bens": 1112000.0,
+   "pct": 35.74,
+   "vice": {
+    "nome": "Zeno Jairo Zmijevski",
+    "nomeUrna": "Zeno",
+    "partido": "PL",
+    "bens": 3007900.0
+   },
+   "coligacao": "HUMILDADE E COMPROMISSO COM O POVO"
+  }
+ ],
+ "vereadores": [
+  {
+   "nome": "Edilson da Silva",
+   "nomeUrna": "Edilson da Silva",
+   "partido": "REPUBLICANOS",
+   "numero": "10000",
+   "votos": 130,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 306000.0
+  },
+  {
+   "nome": "Franciele Baggio Biffi",
+   "nomeUrna": "Franciele Baggio Biffi",
+   "partido": "MDB",
+   "numero": "15190",
+   "votos": 122,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 556000.0
+  },
+  {
+   "nome": "Sidinei Siviero",
+   "nomeUrna": "Sidinei Siviero",
+   "partido": "MDB",
+   "numero": "15789",
+   "votos": 93,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 450000.0
+  },
+  {
+   "nome": "Cleci Maria Geremia Biasuz",
+   "nomeUrna": "Cleci Biasuz",
+   "partido": "MDB",
+   "numero": "15615",
+   "votos": 90,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 1250000.0
+  },
+  {
+   "nome": "Gabriela Santin",
+   "nomeUrna": "Gabriela Santin",
+   "partido": "REPUBLICANOS",
+   "numero": "10110",
+   "votos": 87,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 98000.0
+  },
+  {
+   "nome": "Inelve Tereza Maraschin Dierings",
+   "nomeUrna": "Inelve T M Dierings",
+   "partido": "REPUBLICANOS",
+   "numero": "10777",
+   "votos": 84,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 21500.0
+  },
+  {
+   "nome": "Deoclecio Felski",
+   "nomeUrna": "Deoclecio",
+   "partido": "PP",
+   "numero": "11000",
+   "votos": 65,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 325758.0
+  },
+  {
+   "nome": "Evandro Oliveira da Silva",
+   "nomeUrna": "Evandro Oliveira",
+   "partido": "PL",
+   "numero": "22211",
+   "votos": 62,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 12000.0
+  },
+  {
+   "nome": "Neuro Alan Bau",
+   "nomeUrna": "Neuro Bau",
+   "partido": "PL",
+   "numero": "22929",
+   "votos": 61,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 226000.0
+  }
+ ],
+ "vereadoresPorPartido": [
+  [
+   "MDB",
+   3
+  ],
+  [
+   "REPUBLICANOS",
+   3
+  ],
+  [
+   "PL",
+   2
+  ],
+  [
+   "PP",
+   1
+  ]
+ ],
+ "candidatosVereador": 29
+}
